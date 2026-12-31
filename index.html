@@ -7,7 +7,7 @@
     
     <link href="./index_files/style_cleaned.css" media="print" rel="stylesheet">
     <link href="./index_files/1zdm5m.css" media="screen and (min-width:100000em)" rel="stylesheet" data-type="cq" disabled="">
-    <link rel="stylesheet" href="./index_files/21lcla.css"><link rel="stylesheet" href="./index_files/3pflmx.css" media="screen and (min-width:37.5em)"><link rel="stylesheet" href="./index_files/2x0rvl.css" data-wnd_color_scheme_file=""><link rel="stylesheet" href="./index_files/1hse25.css" data-wnd_color_scheme_desktop_file="" media="screen and (min-width:37.5em)"><link rel="stylesheet" href="./index_files/196n1k.css" data-wnd_additive_color_file=""><link rel="stylesheet" href="./index_files/0aciwr.css" data-wnd_typography_file=""><link rel="stylesheet" href="./index_files/4cyeyd.css" data-wnd_typography_desktop_file="" media="screen and (min-width:37.5em)"><script type="text/javascript" async="" src="./index_files/scripts.js"></script><script>(()=>{let e=!1;const t=()=>{if(!e&&window.innerWidth>=600){for(let e=0,t=document.querySelectorAll('head > link[href*="css"][media="screen and (min-width:37.5em)"]');e<t.length;e++)t[e].removeAttribute("disabled");e=!0}};t(),window.addEventListener("resize",t),"container"in document.documentElement.style||fetch(document.querySelector('head > link[data-type="cq"]').getAttribute("href")).then((e=>{e.text().then((e=>{const t=document.createElement("style");document.head.appendChild(t),t.appendChild(document.createTextNode(e)),import("./index_files/container-query-polyfill.modern.js").then((()=>{let e=setInterval((function(){document.body&&(document.body.classList.add("cq-polyfill-loaded"),clearInterval(e))}),100)}))}))}))})()</script>
+    <link rel="stylesheet" href="./index_files/21lcla.css"><link rel="stylesheet" href="./index_files/3pflmx.css" media="screen and (min-width:37.5em)"><link rel="stylesheet" href="./index_files/2x0rvl.css" data-wnd_color_scheme_file=""><link rel="stylesheet" href="./index_files/1hse25.css" data-wnd_color_scheme_desktop_file="" media="screen and (min-width:37.5em)"><link rel="stylesheet" href="./index_files/196n1k.css" data-wnd_additive_color_file=""><link rel="stylesheet" href="./index_files/0aciwr.css" data-wnd_typography_file=""><link rel="stylesheet" href="./index_files/4cyeyd.css" data-wnd_typography_desktop_file="" media="screen and (min-width:37.5em)"><script>(()=>{let e=!1;const t=()=>{if(!e&&window.innerWidth>=600){for(let e=0,t=document.querySelectorAll('head > link[href*="css"][media="screen and (min-width:37.5em)"]');e<t.length;e++)t[e].removeAttribute("disabled");e=!0}};t(),window.addEventListener("resize",t),"container"in document.documentElement.style||fetch(document.querySelector('head > link[data-type="cq"]').getAttribute("href")).then((e=>{e.text().then((e=>{const t=document.createElement("style");document.head.appendChild(t),t.appendChild(document.createTextNode(e)),import("./index_files/container-query-polyfill.modern.js").then((()=>{let e=setInterval((function(){document.body&&(document.body.classList.add("cq-polyfill-loaded"),clearInterval(e))}),100)}))}))}))})()</script>
 <link rel="preload stylesheet" href="./index_files/2m8msc.css" as="style"><meta name="description" content="Olemme nykyaikainen tehokas tilitoimisto, joka tarjoaa asiakkaille kattavia taloushallinnon ratkaisuja. Meidän avullamme voit keskittyä liiketoimintasi ytimeen, kun me huolehdimme rutiinitehtävistä ja talousasioistasi ammattitaidolla ja tehokkaasti."><meta name="keywords" content="tilitoimisto, kirjanpito, tilinpäätös, veroneuvonta, taloushallinto, pk-yritys, talouskonsultointi, budjetointi, Loppi, Läyliäinen, Suomi"><meta name="apple-mobile-web-app-capable" content="no"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="format-detection" content="telephone=no">
 <script src="https://duyn491kcolsw.cloudfront.net/files/17/173/173e49.js?ph=61a3b1413d" crossorigin="anonymous" type="module"></script>
 
@@ -58,13 +58,7 @@
   }
 }
 </script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y3RRN6KZFE"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-Y3RRN6KZFE');
-</script>
+<script src="/consent.js"></script>
 <style>
 #menu ul.level-1>li.has-sub{position:relative}
 #menu ul.level-1>li.has-sub>ul.ak-dropdown{display:none;position:absolute;top:100%;left:0;z-index:99999;background:rgba(20,20,20,.97);min-width:240px;padding:8px 0;border-radius:0 0 6px 6px;box-shadow:0 6px 16px rgba(0,0,0,.4);list-style:none;margin:0}
@@ -96,9 +90,10 @@
 </div>
 <script>
 (function(){
-if(localStorage.getItem('cb-consent')){document.getElementById('cookie-banner').classList.add('cb-hide');return;}
-document.getElementById('cb-ok').addEventListener('click',function(){localStorage.setItem('cb-consent','accepted');document.getElementById('cookie-banner').classList.add('cb-hide');});
-document.getElementById('cb-no').addEventListener('click',function(){localStorage.setItem('cb-consent','rejected');document.getElementById('cookie-banner').classList.add('cb-hide');});
+var b=document.getElementById('cookie-banner');
+if(cbConsent.get()){b.classList.add('cb-hide');return;}
+document.getElementById('cb-ok').addEventListener('click',function(){cbConsent.accept();b.classList.add('cb-hide');});
+document.getElementById('cb-no').addEventListener('click',function(){cbConsent.reject();b.classList.add('cb-hide');});
 })();
 </script>
 

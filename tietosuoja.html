@@ -7,14 +7,7 @@
 <meta name="description" content="Tilitoimisto Suomalaisen tietosuojaseloste ja evästekäytännöt.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://www.tilitoimistosuomalainen.fi/tietosuoja">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-Y3RRN6KZFE"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-Y3RRN6KZFE');
-</script>
+<script src="/consent.js"></script>
 <link rel="stylesheet" href="./tietoa/21lcla.css">
 <link rel="stylesheet" href="./tietoa/2x0rvl.css">
 <link rel="stylesheet" href="./tietoa/196n1k.css">
@@ -50,15 +43,13 @@ Vuotakuja 5, 12600 Läyliäinen<br>
 jaakko(a)tilitoimistosuomalainen.fi</p>
 
 <h2>Mitä evästeitä sivusto käyttää?</h2>
-<p>Sivusto käyttää Google Tag Manageria (GTM) ja siihen liittyviä analytiikkaevästeitä. Evästeiden avulla seuraamme sivuston kävijämääriä ja käyttötapoja, jotta voimme kehittää sivustoa.</p>
+<p>Sivusto käyttää Google Analyticsia ja sen analytiikkaevästeitä. Ne otetaan käyttöön vasta, kun hyväksyt evästeet. Evästeiden avulla seuraamme sivuston kävijämääriä ja käyttötapoja, jotta voimme kehittää sivustoa.</p>
 
 <table class="ts-table">
 <thead><tr><th>Eväste</th><th>Tarjoaja</th><th>Tarkoitus</th><th>Voimassaolo</th></tr></thead>
 <tbody>
 <tr><td>_ga</td><td>Google Analytics</td><td>Erottaa yksittäiset kävijät toisistaan</td><td>2 vuotta</td></tr>
 <tr><td>_ga_*</td><td>Google Analytics</td><td>Ylläpitää istunnon tilaa</td><td>2 vuotta</td></tr>
-<tr><td>_gid</td><td>Google Analytics</td><td>Erottaa yksittäiset kävijät toisistaan</td><td>24 tuntia</td></tr>
-<tr><td>_gat</td><td>Google Analytics</td><td>Rajoittaa pyyntöjen määrää</td><td>1 minuutti</td></tr>
 </tbody>
 </table>
 
@@ -111,7 +102,7 @@ jaakko(a)tilitoimistosuomalainen.fi</p>
 
 <script>
 document.getElementById('reset-consent').addEventListener('click',function(e){
-e.preventDefault();localStorage.removeItem('cb-consent');
+e.preventDefault();cbConsent.reset();
 alert('Evästevalinta nollattu. Banneri näytetään seuraavalla sivulatauksella.');
 });
 </script>
