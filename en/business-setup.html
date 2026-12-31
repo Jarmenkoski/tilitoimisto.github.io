@@ -584,7 +584,7 @@ document.getElementById('cb-no').addEventListener('click',function(){localStorag
 <p><strong style="color:#ffa726">Jaakko Suomalainen</strong> — Tilitoimisto Suomalainen, Vuotakuja 5, 12600 Läyliäinen, Finland.</p>
 <p>I've been helping new and small businesses with their financial administration for years. I know which things really trip up a new entrepreneur — and at which stage expert help saves money and grey hairs.</p>
 <p>The all-in-one package was born because I noticed how many new entrepreneurs hit their head against the wall between different vendors: the lawyer says one thing, the designer another, the developer a third and the accountant a fourth. I do everything under one roof and I know how the pieces fit together.</p>
-<div class="avk-faq-contact"><a href="tel:+358408496671">+358 40 849 6671</a> · <a href="mailto:suomalainen.jaakko@gmail.com">suomalainen.jaakko@gmail.com</a></div>
+<div class="avk-faq-contact"><a href="tel:+358408496671">+358 40 849 6671</a> · <a href="mailto:jaakko@tilitoimistosuomalainen.fi">jaakko@tilitoimistosuomalainen.fi</a></div>
 </div>
 </div>
 
@@ -679,16 +679,18 @@ if(!wasOpen)item.classList.add('open');
 <h2>Book a <span>free</span> consultation</h2>
 <p>30 minutes by phone or Google Meet. We'll go through your situation and give you an honest assessment — only then do you decide whether to proceed with the package.</p>
 
-<form class="avk-form" action="https://formsubmit.co/suomalainen.jaakko@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="All-in-One Business Setup — consultation request">
-<input type="hidden" name="_next" value="https://www.tilitoimistosuomalainen.fi/en/">
-<input type="hidden" name="_captcha" value="true">
+<form class="avk-form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="f935f2dd-4135-4ee1-b0e3-29413985ebc8">
+<input type="hidden" name="from_name" value="tilitoimistosuomalainen.fi">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="subject" value="All-in-One Business Setup — consultation request">
+<input type="hidden" name="redirect" value="https://www.tilitoimistosuomalainen.fi/en/">
 
 <label for="avk-name">Name *</label>
 <input id="avk-name" name="Name" type="text" required maxlength="150">
 
 <label for="avk-email">Email *</label>
-<input id="avk-email" name="Email" type="email" required maxlength="255">
+<input id="avk-email" name="email" type="email" required maxlength="255">
 
 <label for="avk-phone">Phone number</label>
 <input id="avk-phone" name="Phone" type="tel" pattern="[\.\+\-\(\)0-9 ]+" maxlength="50">
@@ -720,7 +722,7 @@ if(!wasOpen)item.classList.add('open');
 </form>
 
 <div class="avk-contact-alt">
-Prefer to call? <a href="tel:+358408496671">+358 40 849 6671</a> · <a href="mailto:suomalainen.jaakko@gmail.com">Email</a>
+Prefer to call? <a href="tel:+358408496671">+358 40 849 6671</a> · <a href="mailto:jaakko@tilitoimistosuomalainen.fi">Email</a>
 </div>
 </div>
 </div>
@@ -747,7 +749,7 @@ Prefer to call? <a href="tel:+358408496671">+358 40 849 6671</a> · <a href="mai
 				<div class="s-f-l b-s b-s-t0 b-s-b0">
 					<div class="s-f-l-c s-f-l-c-first">
 						<div class="s-f-cr"><span class="it b link">
-	<span class="it-c">Tilitoimisto Suomalainen (Y-tunnus 2788497-7) - Vuotakuja 5, 12600 Läyliäinen - suomalainen.jaakko(a)gmail.com - <a href="/en/privacy" style="color:inherit;text-decoration:underline">Privacy</a></span>
+	<span class="it-c">Tilitoimisto Suomalainen (Y-tunnus 2788497-7) - Vuotakuja 5, 12600 Läyliäinen - jaakko(a)tilitoimistosuomalainen.fi - <a href="/en/privacy" style="color:inherit;text-decoration:underline">Privacy</a></span>
 </span></div>
 			<div class="s-f-sf">
 

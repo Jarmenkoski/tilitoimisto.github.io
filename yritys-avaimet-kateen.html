@@ -587,7 +587,7 @@ document.getElementById('cb-no').addEventListener('click',function(){localStorag
 <p><strong style="color:#ffa726">Jaakko Suomalainen</strong> — Tilitoimisto Suomalainen, Vuotakuja 5, 12600 Läyliäinen.</p>
 <p>Olen auttanut aloittavia ja pieniä yrityksiä taloushallinnossa jo vuosia. Tiedän mitkä asiat uuden yrittäjän polulla oikeasti kaatuvat — ja missä vaiheessa asiantunteva apu säästää rahaa ja harmaita hiuksia.</p>
 <p>Avaimet käteen -paketti syntyi, koska huomasin miten moni aloittaja lyö päätä seinään eri toimittajien välillä: lakimies sanoo yhtä, graafikko toista, koodari kolmatta ja kirjanpitäjä neljättä. Minä teen kaiken saman katon alta ja tiedän miten palat sopivat yhteen.</p>
-<div class="avk-faq-contact"><a href="tel:+358408496671">040 849 6671</a> · <a href="mailto:suomalainen.jaakko@gmail.com">suomalainen.jaakko@gmail.com</a></div>
+<div class="avk-faq-contact"><a href="tel:+358408496671">040 849 6671</a> · <a href="mailto:jaakko@tilitoimistosuomalainen.fi">jaakko@tilitoimistosuomalainen.fi</a></div>
 </div>
 </div>
 
@@ -682,16 +682,18 @@ if(!wasOpen)item.classList.add('open');
 <h2>Varaa <span>maksuton</span> kartoituskeskustelu</h2>
 <p>30 minuuttia puhelimessa tai Google Meetissä. Käymme läpi tilanteesi ja saat rehellisen arvion — vasta sitten päätät etenetkö pakettiin.</p>
 
-<form class="avk-form" action="https://formsubmit.co/suomalainen.jaakko@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="Yritys avaimet käteen -kartoituspyyntö">
-<input type="hidden" name="_next" value="https://www.tilitoimistosuomalainen.fi/">
-<input type="hidden" name="_captcha" value="true">
+<form class="avk-form" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="f935f2dd-4135-4ee1-b0e3-29413985ebc8">
+<input type="hidden" name="from_name" value="tilitoimistosuomalainen.fi">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off" aria-hidden="true">
+<input type="hidden" name="subject" value="Yritys avaimet käteen -kartoituspyyntö">
+<input type="hidden" name="redirect" value="https://www.tilitoimistosuomalainen.fi/">
 
 <label for="avk-nimi">Nimi *</label>
 <input id="avk-nimi" name="Nimi" type="text" required maxlength="150">
 
 <label for="avk-email">Sähköposti *</label>
-<input id="avk-email" name="Email" type="email" required maxlength="255">
+<input id="avk-email" name="email" type="email" required maxlength="255">
 
 <label for="avk-puhelin">Puhelinnumero</label>
 <input id="avk-puhelin" name="Puhelin" type="tel" pattern="[\.\+\-\(\)0-9 ]+" maxlength="50">
@@ -723,7 +725,7 @@ if(!wasOpen)item.classList.add('open');
 </form>
 
 <div class="avk-contact-alt">
-Haluatko mieluummin soittaa?<br><a href="tel:+358408496671">040 849 6671</a> · <a href="mailto:suomalainen.jaakko@gmail.com">sähköposti</a>
+Haluatko mieluummin soittaa?<br><a href="tel:+358408496671">040 849 6671</a> · <a href="mailto:jaakko@tilitoimistosuomalainen.fi">sähköposti</a>
 </div>
 </div>
 </div>
@@ -750,7 +752,7 @@ Haluatko mieluummin soittaa?<br><a href="tel:+358408496671">040 849 6671</a> · 
 				<div class="s-f-l b-s b-s-t0 b-s-b0">
 					<div class="s-f-l-c s-f-l-c-first">
 						<div class="s-f-cr"><span class="it b link">
-	<span class="it-c">Tilitoimisto Suomalainen (Y-tunnus 2788497-7) - Vuotakuja 5, 12600 Läyliäinen - suomalainen.jaakko(a)gmail.com - <a href="https://www.tilitoimistosuomalainen.fi/tietosuoja" style="color:inherit;text-decoration:underline">Tietosuoja</a></span>
+	<span class="it-c">Tilitoimisto Suomalainen (Y-tunnus 2788497-7) - Vuotakuja 5, 12600 Läyliäinen - jaakko(a)tilitoimistosuomalainen.fi - <a href="https://www.tilitoimistosuomalainen.fi/tietosuoja" style="color:inherit;text-decoration:underline">Tietosuoja</a></span>
 </span></div>
 			<div class="s-f-sf">
 
