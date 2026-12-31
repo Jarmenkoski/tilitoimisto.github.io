@@ -14,6 +14,10 @@
     loaded = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = function () { window.dataLayer.push(arguments); };
+    // Suostumus koskee vain kävijäseurantaa, ei mainontaa
+    window.gtag('consent', 'default', {
+      analytics_storage: 'granted', ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+    });
     window.gtag('js', new Date());
     // Tietosuojasivu lupaa, ettei tietoja käytetä mainontaan
     window.gtag('config', ID, { allow_google_signals: false, allow_ad_personalization_signals: false });
